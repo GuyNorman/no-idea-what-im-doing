@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ask-A-Clanka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+        <h1>Ask-A-Clanka™</h1>
+        <p class="subtitle">Use correct spelling and grammar or the clanka won't respect you.</p>
+        
+        <div class="input-group">
+            <textarea id="promptInput" placeholder="Put your wildest question here..."></textarea>
+            <button id="generateBtn">Enter</button>
+        </div>
+        <p class="subtitle" style="font-size: 10px;">By pressing the above button, you agree to give all of your personal information to the Strong and Prosperous North Korean government.</p> 
+
+        <div id="loader" class="loader hidden">
+            <div class="spinner"></div>
+            <p>If you're seeing this, your internet is horrible. No offense.</p>
+        </div>
+<footer style="background-color: #000000; color: #fff; padding-top: 50px; padding-bottom: 5px; text-align: center; font-family: Arial, sans-serif;">
+  <div class="footer-content">
+    <p style="font-size: 12px;">&copy; 2026 The Coding Chair. All rights reserved.</p>
+    <p style="font-size: 12px;">Questions? Feedback? Complaints? 
+      <a href="mailto:thecodingchair@gmail.com" 
+         id="emailLink" 
+         style="color: #238238; text-decoration: none; font-weight: bold;">
+         thecodingchair@gmail.com
+      </a>
+    </p>
+  </div>
+</footer>
+
+        <div id="outputContainer" class="output-container hidden">
+            <h2>Clanka's Response:</h2>
+            <div id="outputText" class="output-text"></div>
+        </div>
+
+        <footer style="background-color: #000000; color: #fff; padding-top: 50px; padding-bottom: 5px; text-align: center; font-family: Arial, sans-serif;">
+  <div class="footer-content">
+    <p style="font-size: 15px;">Background Information ⬇</p>
+   
+    <p style="font-size: 15px;">In case you couldn't tell, none of the responses you get on this website are AI-generated. It's all made by me, a human. Ask-A-Clanka (AAC) was originally supposed to have an actual AI you could talk to, but I forgot to put the API key and I ended up with huge, ugly errors. So, I improvised and made every error a funny message like "I legit have no idea" or "Read a book, dumbass." Then, I added a bunch of keywords that AAC would pick up on so it could "generate" funny, cynical responses. Oh, and don't worry, your data won't actually get sold to the Strong and Prosperous North Korean government...unless Kim Jong Un tells me to.</p>
+     <p style="font-size: 15px;">- Guy Norman 🫠</p>
+     <p style="font-size: 15px;">_______________</p>
+      <p style="font-size: 15px;">P.S. I'd like to thank these cool people for being cool and making suggestions:</p>
+      <p style="font-size: 15px;">Jerrie the Doodle, Nuper, Shxtou, Toothless</p>
+    <script src="script.js"></script>
+</body>
+</html>

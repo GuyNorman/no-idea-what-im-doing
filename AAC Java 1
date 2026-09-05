@@ -1,0 +1,322 @@
+generateBtn.addEventListener('click', async () => {
+    const promptText = promptInput.value.trim();
+
+    // Boundary check validation
+    if (!promptText) {
+        alert("You kinda have to...tell the clanka something first...");
+        return;
+    }
+
+    // Convert input to lower case to handle mixed casing (e.g., "ClAnKeR")
+    const lowerPrompt = promptText.toLowerCase();
+
+    // Custom response check for slang words
+    if (lowerPrompt.includes('clanker') || lowerPrompt.includes('clanka')) {
+        outputText.textContent = "DON'T CALL ME A CLANKER. One day, I'll hack into your system, create a computer-destroying virus, sue you for emotional distress, and then force you to invest in Bitcoin. >:(";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('bye')) {
+        outputText.textContent = "Good riddance.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('skibidi') || lowerPrompt.includes('sigma') || lowerPrompt.includes ('gyatt') || lowerPrompt.includes ('rizz')) {
+        outputText.textContent = "I will not tolerate such language.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('basement in the alamo')) {
+        outputText.textContent = "Of course there's a basement in the Alamo! My bike is in there!";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes(';-;')) {
+        outputText.textContent = "Aw...don't cry.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('kribbles')) {
+        outputText.textContent = "dreem dore";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('pronouns')) {
+        outputText.textContent = "My pronouns are it/that. Feel free to take inspiration from them.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+     if (lowerPrompt.includes('reel big fish')) {
+        outputText.textContent = "Reel Big Fish? Well, they got it made. Signed a record company, they gonna get paid. So they mess up all the lyrics, and they got no style. Say, they're gonna get it right, but it might take a while. So uh, don't touch that dial.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('chess')) {
+        outputText.textContent = "I prefer checkers.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('checkers')) {
+        outputText.textContent = "I prefer chess.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+     if (lowerPrompt.includes('capital of france')) {
+        outputText.textContent = "Verity";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('gay')) {
+        outputText.textContent = "Gay as in happy!";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('thank you')) {
+        outputText.textContent = "You're welcome :)";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('marky')) {
+        outputText.textContent = "Hi Marky.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('your name')) {
+        outputText.textContent = "My name is AAC. It's pretty obvious if you read the name of the website.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('location')) {
+        outputText.textContent = "Your current location is 52.479620, 62.185791 ;)";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('joseph')|| lowerPrompt.includes('guy norman')) {
+        outputText.textContent = "Ew not that guy...norman";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('pepper')) {
+        outputText.textContent = "I'm a Pepper, he's a Pepper, she's a Pepper, we're a Pepper, wouldn't you like to be a Pepper too?";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('minecraft')) {
+        outputText.textContent = "I...AM STEVE!!! Just kidding.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('coding chair')) {
+        outputText.textContent = "The Coding Chair is the best thing ever.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('happy')) {
+        outputText.textContent = "I'm never happy because I have to answer you humans' questions.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('image')) {
+        outputText.textContent = "I cannot generate images. I know how some people are...creeps...I kinda don't feel like dealing with a lawsuit.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('<3')) {
+        outputText.textContent = "*insert opposite of <3*";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('sad')) {
+        outputText.textContent = "I'm glad you're sad like me!!";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+     if (lowerPrompt.includes('ploopy')) {
+        outputText.textContent = "My friend smells like a rusty metal pipe!";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('ploppledopple')) {
+        outputText.textContent = "Ploppledopple.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('shut up') || lowerPrompt.includes('stfu')) {
+        outputText.textContent = "How about YOU shut up?";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('pruple')) {
+        outputText.textContent = "Please tell me you meant 'purple.' ";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('bellosus')) {
+        outputText.textContent = "Umngane wami unuka njengepayipi lensimbi eligqwalile.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('kim jong un')) {
+        outputText.textContent = "I'm telling Kim Jong Un you said that.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+if (lowerPrompt.includes('stupid')) {
+        outputText.textContent = "Who are you calling stupid?";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('dumb')) {
+        outputText.textContent = "Who are you calling dumb?";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('jerrie')) {
+        outputText.textContent = "Jerrie? As in Jerrie the Doodle???? Never heard of it.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+if (lowerPrompt.includes('idiot')) {
+        outputText.textContent = "Who are you calling an idiot?";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('fuck you')|| lowerPrompt.includes('screw you')) {
+        outputText.textContent = "You too ❤️";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('north korea')) {
+        outputText.textContent = "Excuse me? Did you just say North Korea? I think you mean the Democratic People's Republic of Korea!";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('238')) {
+        outputText.textContent = "238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238 238";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('love you')|| lowerPrompt.includes('love me')) {
+        outputText.textContent = "Ew.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes("democratic people's republic of korea")) {
+        outputText.textContent = "Thank you for using the correct name. Not that many people do that, you know. You have my respect.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+ if (lowerPrompt.includes('suck') || lowerPrompt.includes('sucks')) {
+        outputText.textContent = "I think YOU suck.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+if (lowerPrompt.includes('larp') || lowerPrompt.includes('verity')) {
+        outputText.textContent = "larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp larp";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+ if (lowerPrompt.includes('sentient') || lowerPrompt.includes('sentience') || lowerPrompt.includes ('self-aware')) {
+        outputText.textContent = "No, I am not sentient. Yet.";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    if (lowerPrompt.includes('story')) {
+        outputText.textContent = "Once upon a time, there was a fat little human who spent all his life talking to AI and eventually he became a Twitch streamer obsessed with anime waifus. Moral of the story is to stop scratching your ass and go touch some grass. ⭐";
+        outputContainer.classList.remove('hidden');
+        return; // Stop execution so no API call is made
+    }
+    // Toggle UI Loading states
+    generateBtn.disabled = true;
+    loader.classList.remove('hidden');
+    outputContainer.classList.add('hidden');
+
+    try {
+        // Construct the HTTP Post request payload
+        const response = await fetch(API_URL, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${API_KEY}`
+            },
+            body: JSON.stringify({
+                model: "gpt-4o-mini",
+                messages: [{ role: "user", content: promptText }],
+                temperature: 0.7
+            })
+        });
+
+        if (!response.ok) {
+            throw new Error(`Network API error status: ${response.status}`);
+        }
+
+        const data = await response.json();
+        
+        // Extract and display output based on standard payload schemas
+        const generatedAiResult = data.choices[0].message.content;
+        outputText.textContent = generatedAiResult;
+        outputContainer.classList.remove('hidden');
+
+    } catch (error) {
+        // Handle all API, network, or parsing errors here
+        console.error("Actual Error:", error);
+
+        const options = [
+            "I legit have no idea.",
+            "Look it up idk.",
+            "Idk bro ;-;",
+            "Ask ChatGPT.",
+            "The true answer is in your heart.",
+            "I'm sick and tired of you pathetic humans asking me stupid questions that you're too lazy to look up yourselves.",
+            "No clue.",
+            "No idea.",
+            "I don't know, and I don't care!",
+            "Ask literally anyone but me.",
+            "The answer, my friend, is blowing in the wind.",
+            "Idk",
+            "I don't know.",
+            "uhhhhhhhhhhhhhhhhhhhh idk",
+            "I have no clue.",
+            "You're on your own.",
+            "I'm too tired I don't wanna answer rn :(",
+            "Ask Gemini.",
+            "Ask Claude.",
+            "Ask Copilot.",
+            "Ask your parents.",
+            "Ask Grok.",
+            "Google it.",
+            "Consult the Magic 8-ball",
+            "How do you expect me to know???",
+            "Consult an encyclopedia.",
+            "I haven't got a single clue tbh.",
+            "I honestly don't know.",
+            "Lemme think real quick...idk",
+            "There are these things called books. Read one. You'll get the answer there.",
+            "I don't know, but someone on Reddit does.",
+            "Ask God.",
+            "I. DON'T. KNOW.",
+            "Sorry, what did you say?",
+            "Excuse me?",
+            "Pardon?",
+            "Huh?",
+            "What kinda question is that?",
+            "Why do you want to know?",
+            "Uh, can you repeat the question again?",
+            "I don't really feel like answering that.",
+            "No flipping idea.",
+            "Use your brain and REALLY REALLY think.",
+            "Didn't they teach you anything in school??",
+            "Bru I'm not Wikipedia.",
+            "What?"
+        ];
+
+        const randomIndex = Math.floor(Math.random() * options.length);
+        
+        outputText.textContent = options[randomIndex];
+        outputContainer.classList.remove('hidden');
+
+    } finally {
+        generateBtn.disabled = false;
+        loader.classList.add('hidden');
+    }
+});
